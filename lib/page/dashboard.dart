@@ -1,29 +1,31 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_checkbox/pertemuan/pertemuan5.dart';
 // import 'package:latihan6/pertemuan/pertemuan5.dart';
 import 'package:flutter_checkbox/pertemuan/pertemuan6.dart';
+import 'package:flutter_checkbox/pertemuan/pertemuan7.dart';
 // import 'package:latihan6/pertemuan/pertemuan7.dart';
 // import 'package:latihan6/pertemuan/pertemuan8.dart';
 
 class DashboardPage extends StatelessWidget {
   final List<Map<String, dynamic>> menuItems = [
-    // {
-      // "title": "Pertemuan 5",
-      // "icon": Icons.auto_stories,
-      // "color": Colors.blue,
-      // "page": ListviewPage(),
-    // },
+    {
+      "title": "Pertemuan 5",
+      "icon": Icons.auto_stories,
+      "color": Colors.blue,
+      "page": ListPage(),
+    },
     {
       "title": "Pertemuan 6",
       "icon": Icons.auto_stories,
       "color": Colors.green,
       "page": CheckboxPage(),
     },
-    // {
-    //   "title": "Pertemuan 7",
-    //   "icon": Icons.auto_stories,
-    //   "color": Colors.orange,
-    //   "page": RadiobuttonPage(),
-    // },
+    {
+      "title": "Pertemuan 7",
+      "icon": Icons.auto_stories,
+      "color": Colors.orange,
+      "page": RadiobuttonPage(),
+    },
     // {
     //   "title": "Pertemuan 8",
     //   "icon": Icons.auto_stories,
